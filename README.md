@@ -20,5 +20,4 @@ Students currently find campus events through posters, social media posts and gr
 ## Benefits
 - Saves time for students and organisers by using one registration place.
 - Reduces missed events through reminders and a clear events list.
-- Helps organisers plan better by knowing the number of attendees in advance.
-- 
+- Helps organisers plan better by knowing attendance in advance. 
