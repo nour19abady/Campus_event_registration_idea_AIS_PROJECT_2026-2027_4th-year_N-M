@@ -11,5 +11,14 @@ Students currently find campus events through posters, social media posts and gr
 - Faculty staff who promote academic events
 
 ## Proposed Idea
-
+- A cloud-based online page where students can see all upcoming campus events in one place.
+- Students register for an event by filling a short online form.
+- Students receive a confirmation and reminders before the event.
+- Organisers can view the list of registered students and the number of attendees.
+- Event information is stored on the cloud so it is always available and up to date.
+  
 ## Benefits
+- Saves time for students and organisers by using one registration place.
+- Reduces missed events through reminders and a clear events list.
+- Helps organisers plan better by knowing the number of attendees in advance.
+- 
