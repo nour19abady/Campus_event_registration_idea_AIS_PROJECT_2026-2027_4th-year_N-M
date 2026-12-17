@@ -8,6 +8,7 @@ Students currently find campus events through posters, social media posts and gr
 - University students who want to find and join events.
 - Event organisers (student clubs, student unions and faculty staff).
 - Administrators who follow campus activities.
+- Faculty staff who promote academic events
 
 ## Proposed Idea
 
